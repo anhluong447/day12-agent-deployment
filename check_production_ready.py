@@ -10,6 +10,10 @@ import os
 import sys
 import json
 import subprocess
+import io
+
+# Force UTF-8 encoding for standard output on Windows
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 
 def check(name: str, passed: bool, detail: str = "") -> dict:
