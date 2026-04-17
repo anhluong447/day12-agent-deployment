@@ -27,8 +27,8 @@
 
 ### Exercise 2.3: Image size comparison
 - Develop: ~1.1 GB (Includes build-tools, headers, testing kits)
-- Production: ~165 MB (Only the pure python runtime and raw application payload)
-- Difference: ~85% reduction.
+- Production: ~247 MB (Optimized multi-stage slim runtime)
+- Difference: ~77% reduction.
 
 ## Part 3: Cloud Deployment
 
